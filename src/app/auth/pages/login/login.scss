@@ -1,0 +1,285 @@
+
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.login-page {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #17212e;
+}
+
+/* Panneau gauche */
+
+.branding-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 64px;
+  box-sizing: border-box;
+  overflow: hidden;
+  color: #f8fafc;
+  background:
+    radial-gradient(circle at 90% 75%, #51443b 0%, transparent 30%),
+    linear-gradient(145deg, #293e5e, #26313e 45%, #303b48);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.branding-content {
+  margin-top: auto;
+  margin-bottom: 220px;
+  max-width: 500px;
+  z-index: 1;
+}
+
+.tagline {
+  display: inline-block;
+  margin-bottom: 28px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #dbe5f5;
+  font-size: 12px;
+}
+
+.branding-content h1 {
+  margin: 0 0 18px;
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.branding-content p {
+  margin: 0;
+  color: #b9c3d1;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Illustration de la route */
+
+.road-illustration {
+  position: absolute;
+  bottom: 80px;
+  left: 64px;
+  right: 64px;
+  height: 145px;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.road {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #141f2e;
+  clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%);
+}
+
+.road::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 100%;
+  border-left: 4px dashed #f8fafc;
+}
+
+.road::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-left: 5px solid #ff8517;
+  border-right: 5px solid #ff8517;
+  transform: perspective(100px) rotateX(10deg);
+}
+
+/* Pied du panneau */
+
+.branding-footer {
+  position: absolute;
+  bottom: 32px;
+  left: 64px;
+  right: 64px;
+  display: flex;
+  justify-content: space-between;
+  color: #9ca8b8;
+  font-size: 12px;
+}
+
+.branding-footer span:first-child {
+  color: #ff8517;
+}
+
+/* Panneau droit */
+
+.login-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  box-sizing: border-box;
+  background: #f7f8ff;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 40px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.login-card h2 {
+  margin: 0 0 26px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Message d'erreur */
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #ffdcda;
+  color: #a90000;
+  font-size: 14px;
+}
+
+.error-message span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #c51d1d;
+  color: white;
+  font-weight: bold;
+}
+
+/* Formulaire */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  border: 1px solid #edf0f4;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  color: #17212e;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.forgot-password {
+  text-align: right;
+  margin-top: 2px;
+}
+
+.forgot-password a {
+  color: #2457b8;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+button {
+  height: 50px;
+  margin-top: 12px;
+  border: 1px solid #ff8517;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #ff901d, #ff7900);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.96);
+}
+
+/* Adaptation aux petits écrans */
+
+@media (max-width: 900px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .branding-panel {
+    min-height: 300px;
+    padding: 32px;
+  }
+
+  .branding-content {
+    margin: 60px 0 40px;
+  }
+
+  .branding-content h1 {
+    font-size: 26px;
+  }
+
+  .road-illustration,
+  .branding-footer {
+    display: none;
+  }
+
+  .login-panel {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+
+  .login-card h2 {
+    font-size: 24px;
+  }
+}
